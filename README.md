@@ -1,21 +1,7 @@
-# CampusHub — Student Management System
+### Student Management System – Project Description
 
-A responsive student record management application built with Python, Flask, SQLite, HTML and CSS.
+The Student Management System is a web-based application developed using Python, Flask, HTML, CSS, and SQLite. The main objective of this project is to simplify and organize the process of managing student information digitally. It provides an easy-to-use interface for storing, viewing, updating, searching, and deleting student records. The application allows users to add student details such as name, roll number, email address, phone number, course, and other relevant information. Flask is used as the backend framework to handle application logic and user requests, while SQLite is used as the database to store student information securely and efficiently. HTML and CSS are used to create a simple, attractive, and responsive user interface.
 
-## Features
-- Add, view, edit and delete student records
-- Search students by name, email or course
-- Dashboard counts for students and courses
-- SQLite database persistence
-- Responsive desktop and mobile interface
+The system includes essential CRUD operations: Create, Read, Update, and Delete. Users can register new students, view all available student records, edit existing information, and remove records when they are no longer required. A search feature is also implemented to help users quickly find specific student details. Basic form validation is included to reduce incorrect data entry and improve data accuracy. The application also handles duplicate email entries to maintain data consistency.
 
-## Run in VS Code
-1. Extract this ZIP file.
-2. Open the `student_management_system` folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Run `pip install -r requirements.txt`.
-5. Run `python app.py`.
-6. Visit `http://127.0.0.1:5000` in your browser.
-
-The `students.db` database is created automatically.
-For deployment, change the Flask secret key and disable debug mode.
+During the development of this project, I gained practical experience in Python programming, web application development, database connectivity, Flask routing, HTML forms, and CSS styling. I also learned how to connect a backend application with an SQLite database and perform database operations efficiently. This project helped me understand how real-world student information systems work and how software applications can reduce manual work, save time, and improve data management. Overall, the Student Management System strengthened my technical skills and provided practical knowledge of developing a complete database-driven web application.
