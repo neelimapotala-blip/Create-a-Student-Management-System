@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><div class="heading"><div><small>OVERVIEW</small><h1>Student <em>directory.</em></h1><p>Manage student information in one simple place.</p></div><a class="button" href="/add">＋ Add student</a></div>
+<div class="stats"><div><strong>{{stats.total}}</strong><span>Total students</span></div><div><strong>{{stats.courses}}</strong><span>Courses represented</span></div></div>
+<div class="toolbar"><div><h2>All students</h2><p>View, search, and manage student records.</p></div>
+<form action="/" method="get"><input name="search" value="{{search}}" placeholder="Search name, email or course"><button>Search</button></form></div>
+<div class="table-wrap"><table><thead><tr><th>Student</th><th>Email</th><th>Course</th><th>Phone</th><th>Actions</th></tr></thead><tbody>
+{% for s in students %}<tr><td><b class="avatar">{{s.name[:1]|upper}}</b> {{s.name}}</td><td>{{s.email}}</td><td><span class="tag">{{s.course}}</span></td><td>{{s.phone or "—"}}</td><td><a href="/edit/{{s.id}}">Edit</a><form class="inline" action="/delete/{{s.id}}" method="post" onsubmit="return confirm('Delete this student?')"><button class="delete">Delete</button></form></td></tr>
+{% else %}<tr><td colspan="5" class="empty">No student records found. Add your first student to get started.</td></tr>{% endfor %}
+</tbody></table></div><div class="count">Showing {{students|length}} record(s)</div></section>{% endblock %}
